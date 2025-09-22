@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: shashanktu
+  description: A user entity for shashanktu
+  tags:
+    - admin
+    - director    
+spec:
+  profile:
+    displayName: shashanktu
+    email: shashanktu@anycompany.com
+  memberOf:
+    - vam-sre-team
+    - platform-team

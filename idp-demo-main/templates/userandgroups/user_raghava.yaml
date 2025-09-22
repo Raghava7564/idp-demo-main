@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: Raghava7564
+  description: A user entity for Raghava
+  tags:
+    - admin
+    - developer
+spec:
+  profile:
+    displayName: Raghavendra
+    email: raghava@anycompany.com
+  memberOf:
+    - vam-sre-team
+    - platform-team
